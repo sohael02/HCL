@@ -1,13 +1,11 @@
-package com.hcl.spring_demo;
+package com.shaiksohael.taskvault;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SpringDemoApplicationTests {
-
-	@Test
-	void contextLoads() {
-	}
-
+class TaskVaultApplicationTests {
+    @Test
+    void contextLoads() {
+    }
 }
